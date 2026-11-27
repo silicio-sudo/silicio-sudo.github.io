@@ -20,12 +20,30 @@ nuevo, aparece solo en la web.
 
 ```
 silicio-portfolio/
-├── index.html          # estructura de la página
+├── index.html          # estructura de la página (incluye certificaciones)
 ├── css/style.css       # estilos (tema oscuro + neón, animaciones)
 ├── js/projects.js      # datos curados + usuario de GitHub
 ├── js/main.js          # carga de la API, render y animaciones
 └── serve.ps1           # mini-servidor local opcional
 ```
+
+## Certificaciones
+
+La sección `#certificaciones` de `index.html` es contenido estático. Cada
+credencial es una tarjeta `<article class="cert">` con su color de acento en
+`style="--a:#22d3ee"`:
+
+- `cert-type`: categoría (Ciberseguridad ofensiva, IA, Programación…).
+- `cert-meta`: horas y fecha.
+- `cert-desc`: qué se aprendió.
+- `cert-topics`: tecnologías y temas.
+- `cert-foot`: enlace de verificación (`cert-verify`) o sello de institución
+  (`cert-ok`).
+
+Al terminar una formación nueva, duplica una tarjeta, actualiza los datos y
+sube el contador de credenciales de la sección de estadísticas (y, si procede,
+el `hasCredential` del JSON-LD de la cabecera). Los PDF de los certificados no
+se publican en el repositorio: solo se enlaza la verificación oficial.
 
 ## Cómo funciona
 

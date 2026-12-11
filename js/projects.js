@@ -93,6 +93,28 @@ const CURATED = {
       "Pruebas UCI"
     ],
     tech: ["Android"]
+  },
+  "pentest-agents": {
+    order: 7,
+    emoji: "🛡️",
+    color: "#e879f9",
+    tagline: "Pentesting autorizado por fases",
+    description: "Herramientas Windows + Android para evaluaciones de seguridad autorizadas, no intrusivas y no destructivas. Informes PDF/Markdown/JSON y agentes por fases.",
+    explanationTitle: "Explicación de PentestAgent.apk",
+    explanation: "Aplicación Android nativa sin root ni dependencias. Orquesta agentes por fases: alcance y autorización, reconocimiento, enumeración, análisis, validación, evidencia e informe. Exige permiso previo, explícito y vigente, objetivo incluido, puertos permitidos, exclusiones respetadas, nonIntrusiveOnly, nonDestructiveOnly e iHavePermission. Comprueba conexiones TCP sin payload y, en URLs HTTP(S) in-scope, envía HEAD sin cuerpo, credenciales, query, redirecciones ni payloads. Revisa CSP, frame-ancestors, X-Content-Type-Options, X-Frame-Options, Referrer-Policy, Permissions-Policy, HSTS, Content-Type, Server, X-Powered-By, Location y Set-Cookie. No hace exploits, payloads, fuerza bruta, credential attacks, phishing, malware, persistencia, evasión, DoS, exfiltración, lectura de secretos, modificación ni movimiento lateral. Genera report.pdf + report.md + report.json + phases + evidencia saneada + remediación + retest + límites. Pulsa Guardar PDF donde quieras: selector Android ACTION_CREATE_DOCUMENT + ContentResolver; no pide WRITE_EXTERNAL_STORAGE. Requiere solo permiso INTERNET. Descarga e instala la APK permitiendo instalar apps desde la aplicación que la abra; si Android avisa, revisa origen. APK debug-signed, no Play Store. No certifica seguridad; requiere revisión humana, remediación y retest autorizado.",
+    features: [
+      "PentestAgent APK Android nativa",
+      "Windows BAT + versión portable",
+      "Scope y autorización obligatoria",
+      "PDF + Markdown + JSON",
+      "Guardar PDF donde quieras"
+    ],
+    tech: ["Android", "Windows", "PDF", "Agentes"],
+    downloadUrl: "PentestAgent.apk",
+    downloadName: "PentestAgent.apk",
+    downloadLabel: "Descargar PentestAgent.apk",
+    showRepo: false,
+    html_url: "https://silicio-sudo.github.io/"
   }
 };
 

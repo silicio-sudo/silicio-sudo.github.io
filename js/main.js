@@ -181,6 +181,18 @@
         ? '<span class="card-stars"><span class="star">★</span> ' + r.stars + "</span>"
         : "";
 
+    const repoLinkHTML = r.showRepo === false
+      ? ""
+      : '<a class="card-link" href="' + esc(r.html_url) + '" target="_blank" rel="noopener">Ver repo ↗</a>';
+
+    const downloadHTML = r.downloadUrl
+      ? '<a class="card-link" href="' + esc(r.downloadUrl) + '" download="' + esc(r.downloadName || "PentestAgent.apk") + '">' + esc(r.downloadLabel || "Descargar APK") + ' ⬇</a>'
+      : "";
+
+    const explanationHTML = r.explanation
+      ? '<p class="card-desc"><strong>' + esc(r.explanationTitle || "Qué es") + ':</strong> ' + esc(r.explanation) + "</p>"
+      : "";
+
     return (
       '<article class="card reveal" style="--a:' + accent + '">' +
         '<div class="card-top">' +
@@ -189,10 +201,12 @@
         "</div>" +
         '<h3 class="card-title">' + esc(r.name) + "</h3>" +
         '<p class="card-desc">' + esc(r.description) + "</p>" +
+        explanationHTML +
         features +
         tagsHTML +
         '<div class="card-foot">' +
-          '<a class="card-link" href="' + esc(r.html_url) + '" target="_blank" rel="noopener">Ver repo ↗</a>' +
+          repoLinkHTML +
+          downloadHTML +
           starsHTML +
         "</div>" +
       "</article>"

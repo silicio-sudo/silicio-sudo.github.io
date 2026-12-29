@@ -340,7 +340,8 @@
       rutaclima: "Rutaclima",
       futboltotal: "Futboltotal",
       baskettotal: "baskettotal",
-      ciclismototal: "Ciclismototal"
+      ciclismototal: "Ciclismototal",
+      "soplao-cantabru": "Soplao Cántabru"
     };
     return map[key] || key;
   }

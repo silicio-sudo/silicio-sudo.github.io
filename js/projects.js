@@ -94,8 +94,23 @@ const CURATED = {
     ],
     tech: ["Android"]
   },
-  "pentest-agents": {
+  "soplao-cantabru": {
     order: 7,
+    emoji: "⛰️",
+    color: "#f97316",
+    tagline: "Los 10.000 del Soplao, en tu móvil",
+    description: "App Android no oficial para seguir Los 10.000 del Soplao: tracks oficiales, rutómetro, cortes, meteorología, avisos por voz y mapa offline.",
+    features: [
+      "Tracks oficiales de todas las distancias",
+      "Rutómetro vivo: controles, cortes y avituallamientos",
+      "Avisos por voz de ritmo, cortes y desvíos",
+      "Mapa offline por prueba y meteo Open-Meteo",
+      "Grabación GPS, exportación GPX y Strava"
+    ],
+    tech: ["Android", "GPS", "Mapa offline", "Open-Meteo", "Voz"]
+  },
+  "pentest-agents": {
+    order: 8,
     emoji: "🛡️",
     color: "#e879f9",
     tagline: "Pentesting autorizado por fases",
